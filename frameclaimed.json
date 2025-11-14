@@ -1,0 +1,6 @@
+{
+  "image": "https://placehold.co/800x450/png?text=You+claimed+1+point!+Thanks",
+  "buttons": [
+    { "label": "Close", "action": "link", "target": "https://warpcast.com" }
+  ]
+}
